@@ -48,7 +48,8 @@ class StudentAccountTest : FreeSpec({
 
     "Overdraft cannot exceed upper limit" {
         shouldThrow<IllegalArgumentException> {
-            account.overdraft = MAX_OVERDRAFT + 1
+            //account.overdraft = MAX_OVERDRAFT + 1
+            account.overdraft = 100 + 1
         }
     }
 
